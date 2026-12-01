@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>1v1 Maths</title>
+  <meta name="description" content="Duels de calcul mental : entraîne-toi, bats les bots et défie tes amis en temps réel.">
+  <meta name="theme-color" content="#071233">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="1v1 Maths">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="modulepreload" href="js/app.js">
+</head>
+<body class="booting">
+  <div class="bg" aria-hidden="true"><span class="glow blue"></span><span class="glow gold"></span><span class="bolt"></span></div>
+  <main id="app" tabindex="-1">
+    <div class="splash"><img src="img/logo.webp" alt="1v1 Maths" width="200" height="200"></div>
+  </main>
+  <nav id="tabbar" hidden aria-label="Navigation principale">
+    <button data-tab="home"><span class="tab-ico" aria-hidden="true">🏠</span><span data-i18n="nav.home">Accueil</span></button>
+    <button data-tab="friends"><span class="tab-ico" aria-hidden="true">⚔️<i id="friends-badge" class="tab-badge" hidden></i></span><span data-i18n="nav.friends">Amis</span></button>
+    <button data-tab="stats"><span class="tab-ico" aria-hidden="true">📊</span><span data-i18n="nav.stats">Stats</span></button>
+    <button data-tab="profile"><span class="tab-ico" aria-hidden="true">👤</span><span data-i18n="nav.profile">Profil</span></button>
+  </nav>
+  <div id="toasts" aria-live="polite"></div>
+  <noscript>1v1 Maths a besoin de JavaScript pour fonctionner.</noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

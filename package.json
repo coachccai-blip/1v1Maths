@@ -1,0 +1,18 @@
+{
+  "name": "1v1-maths",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Jeu de calcul mental en duel 1v1 — PWA + Netlify Functions + Netlify Blobs",
+  "type": "module",
+  "scripts": {
+    "dev": "netlify dev",
+    "test": "node --test tests/*.test.mjs",
+    "zip": "node scripts/make-zip.mjs"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.12"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

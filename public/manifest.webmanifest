@@ -1,0 +1,18 @@
+{
+  "name": "1v1 Maths — duels de calcul mental",
+  "short_name": "1v1 Maths",
+  "description": "Entraîne-toi au calcul mental, bats les bots et défie tes amis en temps réel.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#071233",
+  "theme_color": "#071233",
+  "categories": ["education", "games"],
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
